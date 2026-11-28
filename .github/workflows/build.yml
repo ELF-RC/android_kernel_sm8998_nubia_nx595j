@@ -118,7 +118,7 @@ jobs:
           tail -n 8 "$CONF"
 
           # 2. Vendor the driver next to the kernel tree.
-          git clone --depth=1 https://github.com/backslashxx/KernelSU.git KernelSU
+          git clone --depth=1 https://github.com/ELF-RC/KernelSU.git KernelSU
 
           # 3. Link drivers/kernelsu -> KernelSU/Kernel (older layouts: the repo root).
           DRV=$(test -d "$PWD/common/drivers" && echo common/drivers || echo drivers)
