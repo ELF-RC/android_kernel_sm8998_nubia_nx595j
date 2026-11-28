@@ -234,4 +234,4 @@ jobs:
 
           path: ${{ env.IMAGE_NAME }}
           if-no-files-found: error
-          retention-days: 30
+          retention-days: 1
